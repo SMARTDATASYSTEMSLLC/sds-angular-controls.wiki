@@ -144,10 +144,12 @@ form-text-toggle:
 ```html
 <form-text-toggle>
 ```
-    options: 
+    options: (see form-toggle)
 ---
-form-numeric-input:
+form-numeric-input (used for monetary)
 ```html
 <form-numeric-input>
 ```
+    options: log (boolean), placeholder, style, layoutCss
+    rightLabel, isReadonly (boolean)
 ---
