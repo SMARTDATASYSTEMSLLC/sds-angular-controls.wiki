@@ -1,5 +1,3 @@
-Currently we have 2 types of controls - our form-directives and our table-directives (grid) control.
-
 Form-Directives
 ===============
 The form controls provide a wrapper around form elements using bootstrap.   The main form control is the 'form-field' control.
