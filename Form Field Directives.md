@@ -71,4 +71,61 @@ A better example would be to include a label and to require this field:
 </form>
 ```
 
+Currently the Form-Field directive supports the following customizations:
+* record (two-way binding)
+* field (one-way binding)
+* isRequired
+* isReadonly
+* label
+* rowClass
+* layout (stacked by default, 'horizontal', 'grid')
+* labelCss
+* layoutCss
+* showLabel (default: true)
+* errorLayoutCss
+* hideValidationMessage (default: false)
+* validationFieldName
+
+### Field types
+
+Field types represent the control to be used inside the form-field, for example, an input, textarea, select/options, etc...  They are all used as followed:
+```html
+<form-field record="myModel" field="stateCode">
+   <form-select items="states"></form-select>
+</form-field>
+```
+
+We currently support the following field types:
+* form-input:
+```html
+<form-input>
+```
+* form-select:
+```html
+<form-select>
+```
+* form-text-area:
+```html
+<form-text-area>
+```
+* form-date-picker:
+```html
+<form-data-picker>
+```
+* form-time-picker:
+```html
+<form-time-picker>
+```
+* form-toggle:
+```html
+<form-toggle>
+```
+* form-text-toggle:
+```html
+<form-text-toggle>
+```
+* form-numeric-input:
+```html
+<form-numeric-input>
+```
 
