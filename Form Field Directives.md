@@ -117,10 +117,12 @@ form-text-area:
 ```html
 <form-text-area>
 ```
+    options: log(boolean), style, layoutCss, isReadonly (boolean)
 ---
 form-date-picker:
 ```html
-<form-data-picker>
+<form-date-picker>
+<form-date-picker disableTimepicker='true'>
 ```
     options: dateFormat, log, style, layoutCss, isReadonly (boolean), disableTimepicker (boolean)
 ---
@@ -128,16 +130,21 @@ form-time-picker:
 ```html
 <form-time-picker>
 ```
+    options: layoutCss, isReadonly (boolean)
 ---
 form-toggle:
 ```html
 <form-toggle>
+<form-toggle toggleSwitchType='inverse' onLabel='Yes' offLabel='No'>
 ```
+    options: log (boolean), toggleField, toggleSwitchType, onLabel
+    offLabel, style, type, layoutCss, isReadonly (boolean)
 ---
 form-text-toggle:
 ```html
 <form-text-toggle>
 ```
+    options: 
 ---
 form-numeric-input:
 ```html
