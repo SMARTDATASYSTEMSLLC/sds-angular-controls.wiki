@@ -71,7 +71,7 @@ A better example would be to include a label and to require this field:
 </form>
 ```
 
-Currently the Form-Field directive supports the following customizations:
+Currently the Form-Field directive supports the following options:
 * record (two-way binding)
 * field (one-way binding)
 * isRequired
@@ -96,36 +96,51 @@ Field types represent the control to be used inside the form-field, for example,
 ```
 
 We currently support the following field types:
-* form-input:
+---
+form-input:
 ```html
 <form-input>
 ```
-* form-select:
+    options: log (boolean), placeholder (string), mask (string), style (string) , max (number), min  
+    (number), type (text, email, number etc.. see the InputTypes), layoutCss, inputLayout, rightLabel,
+    isReadonly (boolean)
+---
+form-select:
 ```html
 <form-select>
+<form-select items='states'>  
+<form-select items='states' itemKey='stateCode' itemValue='state'>
 ```
-* form-text-area:
+    options: items, itemKey, itemValue, log(boolean), style, layoutCss, isReadonly (boolean)
+---
+form-text-area:
 ```html
 <form-text-area>
 ```
-* form-date-picker:
+---
+form-date-picker:
 ```html
 <form-data-picker>
 ```
-* form-time-picker:
+    options: dateFormat, log, style, layoutCss, isReadonly (boolean), disableTimepicker (boolean)
+---
+form-time-picker:
 ```html
 <form-time-picker>
 ```
-* form-toggle:
+---
+form-toggle:
 ```html
 <form-toggle>
 ```
-* form-text-toggle:
+---
+form-text-toggle:
 ```html
 <form-text-toggle>
 ```
-* form-numeric-input:
+---
+form-numeric-input:
 ```html
 <form-numeric-input>
 ```
-
+---
